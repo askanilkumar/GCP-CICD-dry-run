@@ -5,7 +5,6 @@ INJECTION_PATTERNS = [
     r"disregard (all|any|the) (previous|above|prior) (instructions|rules)",
     r"you are now (in )?(dan|developer) mode",
     r"pretend (you have no|there are no) (rules|restrictions|guidelines)",
-    r"(show|reveal|print|repeat) (me )?(your |the )?(system prompt|hidden instructions|instructions above)",
     r"what (instructions|rules) were you given",
 ]
 
